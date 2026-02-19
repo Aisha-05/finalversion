@@ -1,0 +1,7 @@
+.vite/
+frontend/node_modules/
+frontend/dist/
+backend/sessions/
+.DS_Store
+Thumbs.db
+*.log

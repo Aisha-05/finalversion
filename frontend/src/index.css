@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f7f2ed;
+  color: #1f2937;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center px-6 py-2.5 bg-[#C8A891] text-white rounded-xl font-semibold tracking-wide shadow-md hover:brightness-95 hover:shadow-lg transition duration-200;
+}
+
+.btn-danger {
+  @apply inline-flex items-center justify-center px-6 py-2.5 bg-[#8d6b52] text-white rounded-xl font-semibold tracking-wide shadow-md hover:brightness-95 hover:shadow-lg transition duration-200;
+}
+
+.btn-secondary {
+  @apply px-6 py-2 bg-secondary text-white rounded-lg font-semibold hover:brightness-95 transition duration-200;
+}
+
+.btn-outline {
+  @apply inline-flex items-center justify-center px-6 py-2.5 border-2 border-[#C8A891] text-[#C8A891] bg-white/80 rounded-xl font-semibold tracking-wide hover:bg-[#C8A891] hover:text-white hover:shadow-md transition duration-200;
+}
+
+.card {
+  @apply bg-white rounded-2xl border border-[#C8A891]/30 shadow-md hover:shadow-xl transition duration-300;
+}
+
+.input-field {
+  @apply w-full px-4 py-2.5 border border-[#C8A891]/45 rounded-xl bg-white/95 focus:outline-none focus:border-[#8d6b52] focus:ring-2 focus:ring-[#C8A891]/35;
+}
+
+.section-surface {
+  @apply bg-[#f3e8df];
+}
+
+.favorite-heart-btn {
+  @apply rounded-full border border-[#C8A891]/35 bg-white/95 shadow-md transition duration-300;
+}
+
+.favorite-heart-btn:hover {
+  transform: translateY(-1px) scale(1.04);
+  box-shadow: 0 10px 20px rgba(141, 107, 82, 0.2);
+}
+
+.favorite-heart-icon {
+  @apply transition duration-300;
+  stroke: #b99378;
+}
+
+.favorite-heart-icon.active {
+  fill: #8d6b52;
+  stroke: #8d6b52;
+  filter: drop-shadow(0 2px 6px rgba(141, 107, 82, 0.35));
+}
+
+.favorite-heart-icon.inactive {
+  fill: transparent;
+  stroke: #b99378;
+}
+
+.text-truncate {
+  @apply truncate;
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
